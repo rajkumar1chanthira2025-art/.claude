@@ -1,0 +1,12 @@
+{
+  "installMethod": "native",
+  "autoUpdates": false,
+  "firstStartTime": "2026-05-19T06:35:12.394Z",
+  "opusProMigrationComplete": true,
+  "sonnet1m45MigrationComplete": true,
+  "seenNotifications": {},
+  "migrationVersion": 13,
+  "userID": "7c7a87875e7d044e2ce67d90f51659e86a79eebf0a1854cc39c856af189c89a3",
+  "changelogLastFetched": 1779173081529,
+  "autoUpdatesProtectedForNative": true
+}
